@@ -501,7 +501,7 @@ section {
   align-items: center;
   justify-content: center;
 
-  z-index: 100;
+  z-index: 54;
 
   transition: .3s ease;
 }
