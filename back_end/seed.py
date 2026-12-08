@@ -98,7 +98,7 @@ def seed_db():
         author='Gabrielle Corrêa', 
         genre='Romance • Fake Dating', 
         cover='static/img/nos_Seus_Cabelos_Napolitanos.jpeg',
-        bio= "Em Nos Seus Cabelos Napolitanos, Nath quer sair da própria bolha e Luka só quer passar despercebido, até que uma simples mentira os leva a um namoro de mentirinha. Entre desenhos escondidos, olhares demorados e mãos dadas, a obra é um romance cheio de clichês e descobertas sobre a linha cada vez mais fina entre a atuação e o amor de verdade.",
+        bio= "Em Nos Seus Cabelos Napolitanos, uma mentira transforma Nath e Luka em um casal de mentirinha. A obra é um romance leve e doce sobre descobertas, borboletas no estômago e sentimentos impossíveis de fingir.",
         created_at=now
     )
     launch1 = Launch(
@@ -283,13 +283,25 @@ def seed_db():
         caption="Hoje, no Sobre o Escritor, mergulhamos no universo de Clarice Lispector — sua escrita, sua atmosfera e essa liberdade que parece existir justamente naquilo que ainda não conseguimos nomear. ☕📖",
         created_at=now - timedelta(hours=1)
     )
+    
+    article21 = Article(
+        img="static/img/artigo21.png",
+        caption="Escrever um livro parece simples até você perceber que a história também vai mudar junto com você. ✍🏻📖",
+        created_at=now - timedelta(hours=1)
+    )
+
+    article22 = Article(
+        img="static/img/artigo22.png",
+        caption="☕📖 Seu cantinho de leitura não precisa ser perfeito, só precisa ser seu. 🤎",
+        created_at=now - timedelta(hours=1)
+    )
 
     db_session.add_all([livro1, livro2, livro3])
     db_session.add_all([autor1, autor2])
     db_session.add_all([post1, post2, post3])
     db_session.add_all([launch1, launch2])
     db_session.add_all([recommendation1, recommendation2, recommendation3, recommendation4, recommendation5, recommendation6, recommendation7, recommendation8, recommendation9])
-    db_session.add_all([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17, article18, article19, article20])
+    db_session.add_all([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17, article18, article19, article20, article21, article22])
     db_session.commit()
 
     print("Banco populado! 👍")
