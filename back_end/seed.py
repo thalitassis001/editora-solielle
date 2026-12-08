@@ -17,7 +17,7 @@ def seed_db():
 
     livro1 = Book(
         title="Fragmentos de Mim",
-        author="Gabrielle Côrrea",
+        author="Gabrielle Corrêa",
         genre="Poesias",
         synopsis="O livro Fragmentos de Mim reúne poemas que registram as emoções e descobertas de uma jovem de quinze anos enquanto ela tenta entender a si mesma. Cada texto funciona como um retrato de seus conflitos, afetos e inseguranças, revelando o amadurecimento emocional típico da adolescência. É uma obra que busca conexão com o leitor ao revisitar experiências e sentimentos comuns a essa fase da vida.",
         price=35.70,
@@ -60,7 +60,7 @@ def seed_db():
     )
 
     autor2 = Author(
-        name= 'Gabrielle Côrrea',
+        name= 'Gabrielle Corrêa',
         avatar= 'static/img/avatar_bibi.jpeg',
         pet= 'static/img/Snoopy_Solielle.png',
         emoji= '🌸',
@@ -93,6 +93,14 @@ def seed_db():
         title='Artigos que inspiram os autores', excerpt='Confira as reflexões, curiosidades e textos curtos que estimulam os autores.', cover='static/img/artigos.png', created_at=now - timedelta(hours=29)
     )
 
+    launch2= Launch(
+        title='Nos Seus Cabelos Napolitanos', 
+        author='Gabrielle Corrêa', 
+        genre='Romance • Fake Dating', 
+        cover='static/img/nos_Seus_Cabelos_Napolitanos.jpeg',
+        bio= "Em Nos Seus Cabelos Napolitanos, Nath quer sair da própria bolha e Luka só quer passar despercebido, até que uma simples mentira os leva a um namoro de mentirinha. Entre desenhos escondidos, olhares demorados e mãos dadas, a obra é um romance cheio de clichês e descobertas sobre a linha cada vez mais fina entre a atuação e o amor de verdade.",
+        created_at=now
+    )
     launch1 = Launch(
         title='A Casa Onde Dormem as Mulheres', 
         author='Thalita Monteiro', 
@@ -273,13 +281,13 @@ def seed_db():
     article20 = Article(
         img="static/img/artigo20.png",
         caption="Hoje, no Sobre o Escritor, mergulhamos no universo de Clarice Lispector — sua escrita, sua atmosfera e essa liberdade que parece existir justamente naquilo que ainda não conseguimos nomear. ☕📖",
-        created_at=now
+        created_at=now - timedelta(hours=1)
     )
 
     db_session.add_all([livro1, livro2, livro3])
     db_session.add_all([autor1, autor2])
     db_session.add_all([post1, post2, post3])
-    db_session.add_all([launch1])
+    db_session.add_all([launch1, launch2])
     db_session.add_all([recommendation1, recommendation2, recommendation3, recommendation4, recommendation5, recommendation6, recommendation7, recommendation8, recommendation9])
     db_session.add_all([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17, article18, article19, article20])
     db_session.commit()
