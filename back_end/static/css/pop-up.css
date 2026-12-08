@@ -193,6 +193,11 @@
   text-align: center;
   padding: 1rem;
   transition: transform 0.2s;
+
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  flex: 1;
 }
 .launch-card:hover {
   transform: translateY(-4px);
@@ -202,6 +207,7 @@
   width: 100%;
   border-radius: 0.5rem;
   object-fit: cover;
+  aspect-ratio: 3/5;
 }
 
 .launch-card h4 {
