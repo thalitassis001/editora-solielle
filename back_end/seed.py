@@ -300,7 +300,7 @@ def seed_db():
     db_session.add_all([livro1, livro2, livro3, livro4])
     db_session.add_all([autor1, autor2])
     db_session.add_all([post1, post2, post3])
-    db_session.add_all([launch1, launch2])
+    db_session.add_all([launch1])
     db_session.add_all([recommendation1, recommendation2, recommendation3, recommendation4, recommendation5, recommendation6, recommendation7, recommendation8, recommendation9])
     db_session.add_all([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17, article18, article19, article20, article21, article22])
     db_session.commit()
