@@ -47,6 +47,15 @@ def seed_db():
         # link="https://www.amazon.com.br/Check-Mental-Cada-quarto-luta/dp/6598927609/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=184FXV4KXPHHX&dib=eyJ2IjoiMSJ9.K8VqxLGGGaNGswV_krLh1OVKJbBdg7w6pANXSGN8QnIiHN1LQLlSJDbDc3YjR1JpC-PditQWozMPLe9tZSQZv0c_VXomK_UtTVZGgNLTPEoJCzamcyP-XZiojZ3TqwcVK0UcMdbMepjn2tGuJlS9b5RwbzEypR3Jlm_EGo6ZJRRKY5WDiaoPDTMGJCuqh4hoBpg8CDY9fcj2aPdKKjZDUxG-uZzPoMphfxG-bb2fUjFtMa3Siygf6e6eU9C6ic66p3-rZF7TSP0LEKOayE-UL1JhgBWp4uNk1jMW8A3CzFU.dM_4HjLWym1_ErvuIWU51jYIb02tRaEB5-n8gWFlfZw&dib_tag=se&keywords=check-in+Mental&qid=1767725697&sprefix=check-in+mental%2Caps%2C209&sr=8-1&ufe=app_do%3Aamzn1.fos.6d798eae-cadf-45de-946a-f477d47705b9",
         created_at=now - timedelta(hours = 35)
     )
+    livro4 = Book(
+        title='Nos Seus Cabelos Napolitanos', 
+        author='Gabrielle Corrêa', 
+        genre='Romance', 
+        synopsis= "Em Nos Seus Cabelos Napolitanos, Nath quer sair da própria bolha e Luka só quer passar despercebido, até que uma simples mentira os leva a um namoro de mentirinha. Entre desenhos escondidos, olhares demorados e mãos dadas, a obra é um romance cheio de clichês e descobertas sobre a linha cada vez mais fina entre a atuação e o amor de verdade.",
+        price=45.25,
+        cover='static/img/nos_Seus_Cabelos_Napolitanos.jpeg',
+        created_at=now
+    )
 
     autor1 = Author(
         name= 'Thalita Monteiro',
@@ -93,14 +102,6 @@ def seed_db():
         title='Artigos que inspiram os autores', excerpt='Confira as reflexões, curiosidades e textos curtos que estimulam os autores.', cover='static/img/artigos.png', created_at=now - timedelta(hours=29)
     )
 
-    launch2= Launch(
-        title='Nos Seus Cabelos Napolitanos', 
-        author='Gabrielle Corrêa', 
-        genre='Romance • Fake Dating', 
-        cover='static/img/nos_Seus_Cabelos_Napolitanos.jpeg',
-        bio= "Em Nos Seus Cabelos Napolitanos, uma mentira transforma Nath e Luka em um casal de mentirinha. A obra é um romance leve e doce sobre descobertas, borboletas no estômago e sentimentos impossíveis de fingir.",
-        created_at=now
-    )
     launch1 = Launch(
         title='A Casa Onde Dormem as Mulheres', 
         author='Thalita Monteiro', 
@@ -296,7 +297,7 @@ def seed_db():
         created_at=now - timedelta(hours=1)
     )
 
-    db_session.add_all([livro1, livro2, livro3])
+    db_session.add_all([livro1, livro2, livro3, livro4])
     db_session.add_all([autor1, autor2])
     db_session.add_all([post1, post2, post3])
     db_session.add_all([launch1, launch2])
